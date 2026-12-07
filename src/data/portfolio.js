@@ -14,7 +14,8 @@ export const profile = {
   email: '', // opcional
   about: [
     'Sou desenvolvedor em constante aprendizado, de Natal/RN. Gosto de entender o problema inteiro: do banco de dados e da API até a tela que a pessoa usa.',
-    'No back-end trabalho com Java (Spring Boot), Node.js (Express, PostgreSQL, Prisma) e Python (Flask). No front-end, com React e Vite. Também uno software e hardware, como no projeto de ignição remota de PC com ESP32.',
+    'No back-end trabalho com Java (Spring Boot), Node.js (Express, PostgreSQL, Prisma) e Python (Flask). No front-end, com React e Vite. Também uno software e hardware, como no projeto de ignição remota de PC com ESP32, e estudo desenvolvimento de jogos (Unity) e mobile.',
+    'Faço Análise e Desenvolvimento de Sistemas e fiz o curso profissionalizante de Programação Full Stack do SENAI & Petrobras, além de formações na Alura.',
     'Publico meus projetos no GitHub e coloco no ar na Vercel, porque aprendo mais quando o código roda de verdade.',
   ],
   stats: [
@@ -62,6 +63,7 @@ export const skillGroups = [
   { title: 'Front-end', items: ['React', 'Vite', 'JavaScript', 'HTML', 'CSS', 'Axios'] },
   { title: 'Dados', items: ['PostgreSQL', 'Prisma', 'SQL'] },
   { title: 'IoT', items: ['ESP32', 'C++', 'Wake-on-LAN'] },
+  { title: 'Games e Mobile', items: ['Unity', 'Game Design', 'Desenvolvimento mobile'] },
   { title: 'Ferramentas', items: ['Git', 'GitHub', 'Vercel', 'Swagger / OpenAPI', 'Nodemon'] },
 ];
 
@@ -175,32 +177,47 @@ export const filters = [
   { id: 'iot', label: 'IoT' },
 ];
 
-// Baseado no GitHub. Edite com suas experiências, cursos e datas do LinkedIn.
+// Formação e trajetória. Se tiver datas (ano de início/fim), coloque no campo `period`.
 export const career = [
   {
-    period: 'Atualmente',
+    badge: 'Atualmente',
+    period: 'Hoje',
     title: 'Desenvolvedor Full-Stack em formação',
     place: 'Natal, RN',
     description:
-      'Construo projetos completos, do banco de dados à interface, e publico no GitHub. Foco em código limpo, boas práticas e entrega no ar.',
+      'Construo projetos completos, do banco de dados à interface, e publico no GitHub: APIs em Node.js, Java e Python, front-ends em React e IoT com ESP32.',
   },
   {
-    period: 'Projetos em equipe',
-    title: 'SENAIgo · gamificação para alunos',
-    place: 'React · QR Code · JWT',
-    description: 'Front-end de um sistema de pontos e loja, com leitura de QR Code, login e painel de administração.',
-  },
-  {
-    period: 'Back-end',
-    title: 'APIs REST com Node.js, Java e Python',
-    place: 'Express · Spring Boot · Flask',
+    badge: 'Faculdade',
+    period: 'Ensino superior',
+    title: 'Análise e Desenvolvimento de Sistemas',
+    place: 'Graduação',
     description:
-      'EcoNoMia (PostgreSQL, Prisma, Swagger), ScreenMatch (OMDb e OpenAI) e uma API Flask com autenticação.',
+      'Base teórica de engenharia de software, banco de dados, estrutura de dados e lógica de programação.',
   },
   {
-    period: 'IoT',
-    title: 'Ignição remota com ESP32',
-    place: 'React · Vercel · C++',
-    description: 'Do firmware à interface web: um sistema que liga o PC de longe via Wake-on-LAN.',
+    badge: 'Curso profissionalizante',
+    period: 'SENAI & Petrobras',
+    title: 'Programação Full Stack',
+    place: 'SENAI · Petrobras',
+    description:
+      'Formação prática em desenvolvimento full stack, com projetos em equipe como o SENAIgo, sistema de gamificação com QR Code.',
+  },
+  {
+    badge: 'Alura',
+    period: 'Alura · Back-end',
+    title: 'Back-end Java com Spring Boot e API do ChatGPT',
+    place: 'Alura',
+    description:
+      'Construí uma API REST em Java com Spring Boot integrada à API da OpenAI (ChatGPT) para traduzir títulos de filmes e séries, junto com o OMDb.',
+    link: { label: 'Ver projeto ScreenMatch', url: 'https://github.com/yVictor0/SCREENMATCH_SPRINGBOOT' },
+  },
+  {
+    badge: 'Alura',
+    period: 'Alura · Games e Mobile',
+    title: 'Programação de jogos, Unity, Game Designer e Mobile',
+    place: 'Alura',
+    description:
+      'Formações em desenvolvimento de jogos com Unity, game design e desenvolvimento mobile.',
   },
 ];

@@ -1,0 +1,17 @@
+export const BINARY_CONFIG = {
+  quantidade: 125,
+  smallMinSize: 10,
+  smallMaxSize: 26,
+  largeMinSize: 42,
+  largeMaxSize: 68,
+  largeChance: 0.22,
+  clusterChance: 0.65,
+  clusterSpread: 110,
+  minSpeed: 0.25,
+  maxSpeed: 1.05,
+  baseOpacity: 0.06,
+  revealOpacity: 0.96,
+  mouseRadius: 230,
+  backgroundColor: '#07050f',
+  fontFamily: '"Fira Code", "JetBrains Mono", monospace',
+};
